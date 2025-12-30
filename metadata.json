@@ -1,0 +1,5 @@
+{
+  "name": "47a-CacheMaster: System Design Interactive",
+  "description": "An interactive educational tool to visualize and understand system design caching concepts, patterns, and eviction policies.",
+  "requestFramePermissions": []
+}
